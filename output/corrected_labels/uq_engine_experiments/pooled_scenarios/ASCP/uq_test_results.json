@@ -1,0 +1,69 @@
+{
+  "method": "AdaptiveSCP-Scale",
+  "task": "2D-localization",
+  "num_test_samples": 1728,
+  "model": {
+    "backbone": "ADN",
+    "uq_model": "ASCP"
+  },
+  "calibration": {
+    "num_calibration_samples": 2592,
+    "sla_levels": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "qhat": {
+      "0.9": 1.9605804681777954,
+      "0.95": 2.510380744934082,
+      "0.99": 4.568521976470947
+    }
+  },
+  "sla_results": {
+    "0.9": {
+      "method": "AdaptiveSCP-Scale",
+      "alpha": 0.09999999999999998,
+      "calibration_size": null,
+      "test_size": 1728,
+      "qhat_mm": 1.9605804681777954,
+      "test_mean_error_mm": 69.16376495361328,
+      "test_median_error_mm": 30.62582015991211,
+      "test_p90_error_mm": 187.29029846191406,
+      "test_p95_error_mm": 265.468994140625,
+      "true_coverage": 0.8859953703703703,
+      "breach_rate": 0.11400462962962965,
+      "mean_interval_radius_mm": 123.75553131103516,
+      "median_interval_radius_mm": 59.80929183959961
+    },
+    "0.95": {
+      "method": "AdaptiveSCP-Scale",
+      "alpha": 0.050000000000000044,
+      "calibration_size": null,
+      "test_size": 1728,
+      "qhat_mm": 2.510380744934082,
+      "test_mean_error_mm": 69.16376495361328,
+      "test_median_error_mm": 30.62582015991211,
+      "test_p90_error_mm": 187.29029846191406,
+      "test_p95_error_mm": 265.468994140625,
+      "true_coverage": 0.9421296296296297,
+      "breach_rate": 0.05787037037037035,
+      "mean_interval_radius_mm": 158.4599609375,
+      "median_interval_radius_mm": 76.58145141601562
+    },
+    "0.99": {
+      "method": "AdaptiveSCP-Scale",
+      "alpha": 0.010000000000000009,
+      "calibration_size": null,
+      "test_size": 1728,
+      "qhat_mm": 4.568521976470947,
+      "test_mean_error_mm": 69.16376495361328,
+      "test_median_error_mm": 30.62582015991211,
+      "test_p90_error_mm": 187.29029846191406,
+      "test_p95_error_mm": 265.468994140625,
+      "true_coverage": 0.9913194444444444,
+      "breach_rate": 0.00868055555555558,
+      "mean_interval_radius_mm": 288.3737487792969,
+      "median_interval_radius_mm": 139.36691284179688
+    }
+  }
+}

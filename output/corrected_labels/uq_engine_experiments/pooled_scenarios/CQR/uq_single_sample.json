@@ -1,0 +1,43 @@
+{
+  "method": "CQR",
+  "task": "2D-localization",
+  "sample_index": 0,
+  "model": {
+    "backbone": "ADN",
+    "uq_model": "CQR"
+  },
+  "point_prediction": [
+    620.84814453125,
+    3248.369873046875
+  ],
+  "true_position": [
+    732.0,
+    3404.0
+  ],
+  "sla_results": {
+    "0.9": {
+      "target_coverage": 0.9,
+      "radius_mm": 210.29339599609375,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 205.09982299804688,
+      "qhat_mm": 5.193572998046875
+    },
+    "0.95": {
+      "target_coverage": 0.95,
+      "radius_mm": 224.25479125976562,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 217.60711669921875,
+      "qhat_mm": 6.647666931152344
+    },
+    "0.99": {
+      "target_coverage": 0.99,
+      "radius_mm": 300.89508056640625,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 217.60711669921875,
+      "qhat_mm": 83.28797912597656
+    }
+  }
+}

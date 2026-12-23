@@ -1,0 +1,4 @@
+best_model.ckpt
+best_cqr_head.ckpt
+best_ascp_scale.ckpt
+*.part

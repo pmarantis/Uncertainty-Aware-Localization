@@ -1,0 +1,43 @@
+{
+  "method": "ASCP",
+  "task": "2D-localization",
+  "sample_index": 0,
+  "model": {
+    "backbone": "ADN",
+    "uq_model": "ASCP"
+  },
+  "point_prediction": [
+    620.84814453125,
+    3248.369873046875
+  ],
+  "true_position": [
+    732.0,
+    3404.0
+  ],
+  "sla_results": {
+    "0.9": {
+      "target_coverage": 0.9,
+      "radius_mm": 359.6367492675781,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 183.43380737304688,
+      "qhat_mm": 1.9605804681777954
+    },
+    "0.95": {
+      "target_coverage": 0.95,
+      "radius_mm": 460.48870849609375,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 183.43380737304688,
+      "qhat_mm": 2.510380744934082
+    },
+    "0.99": {
+      "target_coverage": 0.99,
+      "radius_mm": 838.0213623046875,
+      "covered": true,
+      "error_mm": 191.2471466064453,
+      "base_radius_mm": 183.43380737304688,
+      "qhat_mm": 4.568521976470947
+    }
+  }
+}
